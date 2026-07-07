@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordionary — Support</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1a; --muted: #666; --card: #f6f6f8; --accent: #e84e3c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f0f10; --fg: #ededed; --muted: #9a9a9a; --card: #1c1c1f; --accent: #ff6a58; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 48px 22px 72px;
+    line-height: 1.65; color: var(--fg); background: var(--bg);
+  }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 1.8em 0 .3em; }
+  p { margin: .55em 0; }
+  .muted { color: var(--muted); font-size: .9rem; }
+  .lead { font-size: 1.05rem; }
+  .card { background: var(--card); border-radius: 14px; padding: 16px 20px; margin: 1.2em 0; }
+  a { color: var(--accent); }
+  .faq h2 { font-size: 1.05rem; margin-bottom: .15em; }
+  .faq p { color: var(--muted); margin-top: 0; }
+  footer { margin-top: 3em; color: var(--muted); font-size: .85rem; }
+  strong { font-weight: 600; }
+</style>
+</head>
+<body>
+  <h1>Wordionary — Support</h1>
+  <p class="muted">Need help with the game? You're in the right place.</p>
+
+  <div class="card">
+    <p style="margin:.2em 0"><strong>Contact:</strong>
+    <a href="mailto:emmantorresph@gmail.com?subject=Wordionary%20Support">emmantorresph@gmail.com</a></p>
+    <p class="muted" style="margin:.2em 0">We usually reply within a couple of days.</p>
+  </div>
+
+  <h2>How to play</h2>
+  <p>Drag your finger across <strong>touching</strong> letters — in any direction, including
+  diagonally — to spell a word, then lift to submit. Words must be at least 3 letters, and you
+  can't reuse a tile within the same word. Longer words score more.</p>
+
+  <div class="faq">
+    <h2>How is scoring calculated?</h2>
+    <p>By word length: 3–4 letters = 1 point, 5 = 2, 6 = 3, 7 = 5, 8 or more = 11.</p>
+
+    <h2>What is the "Qu" tile?</h2>
+    <p>It counts as the two letters Q and U together — so "QUIT" uses the Qu tile plus I and T.</p>
+
+    <h2>How do hints work?</h2>
+    <p>Tap the lightbulb to reveal a word's first letter and highlight where it starts on the
+    board. You get 5 hints to start each day, and earn an extra hint each time you finish a round.</p>
+
+    <h2>What are the two game modes?</h2>
+    <p><strong>Untimed</strong> lets you find as many words as you like. <strong>Timed</strong>
+    is a 3-minute round. Switch modes in Settings.</p>
+
+    <h2>How do I reset my progress?</h2>
+    <p>Open Settings → Statistics → <strong>Reset statistics</strong>. This clears your level,
+    XP, achievements, and all-time stats. Your preferences are kept.</p>
+
+    <h2>Are the definitions and the game available offline?</h2>
+    <p>Yes. The entire game — including word definitions — works completely offline. Wordionary
+    never needs an internet connection.</p>
+
+    <h2>Do you collect any of my data?</h2>
+    <p>No. Wordionary collects no personal data and has no ads, analytics, or tracking. See our
+    <a href="https://emmantorresph.github.io/wordionary-privacy/">Privacy Policy</a>.</p>
+  </div>
+
+  <footer>© 2026 Emmanuel Torres · Wordionary</footer>
+</body>
+</html>
